@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Delegation</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div id="form" class="text-center py-8 flex flex-col gap-4">
+        <h2 class="text-2xl font-semibold">Form</h2>
+        <div class="flex flex-col gap-4">
+            <input class="border border-1 p-1 px-2 rounded-xl w-[300px] mx-auto" type="text" placeholder="Name"
+                data-uppercase />
+            <input class="border border-1 p-1 px-2 rounded-xl w-[300px] mx-auto" type="text" placeholder="City" />
+            <input class="border border-1 p-1 px-2 rounded-xl w-[300px] mx-auto" type="text" placeholder="State" />
+        </div>
+    </div>
+
+    <!-- HTML allows us to create any attribute that starts with data- -->
+
+    <script src="./event-delegation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="text-center py-8">
+        <h1 class="mb-2 text-2xl font-semibold">Counter</h1>
+        <div class="flex flex-col gap-8">
+            <p id="count" class="text-3xl mt-4"></p>
+            <div class="flex gap-3 mx-auto">
+                <button id="startBtn" class="bg-blue-500 p-2 px-7 rounded-xl text-white text-md cursor-pointer">Start</button>
+                <button id="stopBtn" class="bg-green-500 p-2 px-7 rounded-xl text-white text-md cursor-pointer">Stop</button>
+                <button id="resetBtn" class="bg-red-500 p-2 px-7 rounded-xl text-white text-md cursor-pointer">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./counter.js"></script>
+</body>
+</html>
