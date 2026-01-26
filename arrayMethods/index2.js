@@ -59,6 +59,7 @@ const firstBlueIndex = colors.indexOf("blue");
 console.log(firstBlueIndex);
 // if Not found → returns -1
 
+
 /* 7. lastIndexOf() – Last occurrence index */
 const lastBlueIndex = colors.lastIndexOf("blue");
 console.log(lastBlueIndex);
